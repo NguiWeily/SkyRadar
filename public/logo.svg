@@ -1,0 +1,28 @@
+<svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyradar-ring" x1="12" y1="12" x2="88" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9" />
+      <stop offset="50%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    <linearGradient id="skyradar-sweep" x1="50" y1="50" x2="86" y2="20" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.55" />
+    </linearGradient>
+    <linearGradient id="skyradar-dish" x1="28" y1="28" x2="72" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F97316" />
+      <stop offset="100%" stop-color="#EC4899" />
+    </linearGradient>
+  </defs>
+  <!-- Outer SkyRadar concentric signal rings -->
+  <circle cx="50" cy="50" r="40" stroke="url(#skyradar-ring)" stroke-width="3.5" stroke-opacity="0.9" />
+  <circle cx="50" cy="50" r="28" stroke="#0EA5E9" stroke-width="2.5" stroke-dasharray="6 5" stroke-opacity="0.7" />
+  <circle cx="50" cy="50" r="16" stroke="#10B981" stroke-width="2.5" stroke-opacity="0.85" />
+  <!-- Radar sweep wedge -->
+  <path d="M50 50 L78 22 A39.5 39.5 0 0 1 88 50 Z" fill="url(#skyradar-sweep)" />
+  <!-- Crosshair axes -->
+  <path d="M50 8V20M50 80V92M8 50H20M80 50H92" stroke="#6366F1" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.65" />
+  <!-- Central radar beacon & ping target -->
+  <circle cx="50" cy="50" r="6.5" fill="url(#skyradar-dish)" />
+  <circle cx="71" cy="31" r="4.5" fill="#F59E0B" stroke="#FFFFFF" stroke-width="1.5" />
+</svg>

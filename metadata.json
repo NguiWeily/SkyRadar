@@ -1,0 +1,8 @@
+{
+  "name": "Website Accessibility, Security \u0026 Performance Checker",
+  "description": "Web Application Code Audit",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
